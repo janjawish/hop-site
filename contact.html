@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — HOP</title>
+  <meta name="description" content="Rejoignez HOP ou demandez un devis pour l'export avancé des données.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html"><img src="assets/logo-color.svg" alt="Logo HOP"></a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+          <li><a href="entreprises.html">Entreprise</a></li>
+          <li><a href="offres.html">Offres</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-primary" href="contact.html">Rejoindre HOP</a>
+        <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="eyebrow"><span class="toggle-mark"></span> Contact</span>
+        <h1 class="section-title">Rejoignez HOP.</h1>
+        <p class="lead">Utilisez ce formulaire comme point d'entrée vitrine pour rejoindre la plateforme ou demander un devis pour l'export avancé des données.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-card">
+        <div class="card reveal">
+          <h2 style="font-size:2rem; margin-top:0;">Parlons de votre entreprise.</h2>
+          <p>Formulaire vitrine prêt à intégrer. Il est volontairement statique pour votre rendu, sans logique de base de données.</p>
+          <form>
+            <div class="form-grid">
+              <div>
+                <label for="nom">Nom</label>
+                <input class="input" id="nom" type="text" placeholder="Votre nom">
+              </div>
+              <div>
+                <label for="entreprise">Entreprise</label>
+                <input class="input" id="entreprise" type="text" placeholder="Nom de l'entreprise">
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input class="input" id="email" type="email" placeholder="contact@entreprise.fr">
+              </div>
+              <div>
+                <label for="taille">Nombre de collaborateurs</label>
+                <input class="input" id="taille" type="text" placeholder="Ex. 80">
+              </div>
+              <div class="full">
+                <label for="besoin">Votre besoin</label>
+                <select id="besoin">
+                  <option>Rejoindre HOP</option>
+                  <option>Demander un devis</option>
+                  <option>Découvrir l'application</option>
+                </select>
+              </div>
+              <div class="full">
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="Parlez-nous de votre besoin, de votre contexte ou de vos objectifs RSE."></textarea>
+              </div>
+            </div>
+            <div style="margin-top:20px; display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
+              <button class="btn btn-primary" type="button">Envoyer la demande</button>
+              <span class="helper">Version vitrine statique · pas d'envoi réel configuré</span>
+            </div>
+          </form>
+        </div>
+
+        <div class="card neon reveal">
+          <h2 style="font-size:2rem; margin-top:0;">Un besoin simple ?</h2>
+          <p>Accès gratuit à la plateforme. Export avancé des données sur devis.</p>
+          <div class="badge-row">
+            <span class="badge">contact@hop.fr</span>
+            <span class="badge">hopapp.fr</span>
+          </div>
+          <div style="margin-top:28px;">
+            <img src="assets/mascot.png" alt="Mascotte HOP" style="max-width:280px; margin-inline:auto;">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html"><img src="assets/logo-color.svg" alt="Logo HOP"></a>
+      <div class="footer-links">
+        <a href="fonctionnalites.html">Fonctionnalités</a>
+        <a href="entreprises.html">Entreprise</a>
+        <a href="offres.html">Offres</a>
+        <a href="contact.html">contact@hop.fr</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
