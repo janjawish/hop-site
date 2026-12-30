@@ -19,4 +19,5 @@ Exemple Python :
 python3 -m http.server 8000
 puis ouvrir http://localhost:8000
 
-Le formulaire de contact est volontairement statique pour le rendu.
+Le formulaire déployé sur hop.janjawish.fr utilise la fonction Vercel /api/contact.
+Renseigner TURNSTILE_SITE_KEY, TURNSTILE_SECRET_KEY et une clé INTRANET_FORM_KEY dédiée au site HOP.

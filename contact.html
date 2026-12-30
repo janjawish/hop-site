@@ -42,28 +42,28 @@
       <div class="container contact-card">
         <div class="card reveal">
           <h2 style="font-size:2rem; margin-top:0;">Parlons de votre entreprise.</h2>
-          <p>Formulaire vitrine prêt à intégrer. Il est volontairement statique pour votre rendu, sans logique de base de données.</p>
-          <form>
+          <p>Décrivez votre besoin. Votre demande sera transmise à l'équipe HOP.</p>
+          <form id="hop-contact" method="post" action="/api/contact">
             <div class="form-grid">
               <div>
                 <label for="nom">Nom</label>
-                <input class="input" id="nom" type="text" placeholder="Votre nom">
+                <input class="input" id="nom" name="nom" type="text" minlength="2" maxlength="100" required placeholder="Votre nom">
               </div>
               <div>
                 <label for="entreprise">Entreprise</label>
-                <input class="input" id="entreprise" type="text" placeholder="Nom de l'entreprise">
+                <input class="input" id="entreprise" name="entreprise" type="text" minlength="2" maxlength="120" required placeholder="Nom de l'entreprise">
               </div>
               <div>
                 <label for="email">Email</label>
-                <input class="input" id="email" type="email" placeholder="contact@entreprise.fr">
+                <input class="input" id="email" name="email" type="email" maxlength="254" required placeholder="contact@entreprise.fr">
               </div>
               <div>
                 <label for="taille">Nombre de collaborateurs</label>
-                <input class="input" id="taille" type="text" placeholder="Ex. 80">
+                <input class="input" id="taille" name="taille" type="text" maxlength="50" placeholder="Ex. 80">
               </div>
               <div class="full">
                 <label for="besoin">Votre besoin</label>
-                <select id="besoin">
+                <select id="besoin" name="besoin">
                   <option>Rejoindre HOP</option>
                   <option>Demander un devis</option>
                   <option>Découvrir l'application</option>
@@ -71,13 +71,15 @@
               </div>
               <div class="full">
                 <label for="message">Message</label>
-                <textarea id="message" placeholder="Parlez-nous de votre besoin, de votre contexte ou de vos objectifs RSE."></textarea>
+                <textarea id="message" name="message" minlength="10" maxlength="3000" required placeholder="Parlez-nous de votre besoin, de votre contexte ou de vos objectifs RSE."></textarea>
               </div>
             </div>
             <div style="margin-top:20px; display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
-              <button class="btn btn-primary" type="button">Envoyer la demande</button>
-              <span class="helper">Version vitrine statique · pas d'envoi réel configuré</span>
+              <button class="btn btn-primary" type="submit" disabled>Envoyer la demande</button>
+              <span class="helper" role="status">Vérification de la disponibilité du formulaire…</span>
             </div>
+            <div data-turnstile></div>
+            <input name="website" type="text" autocomplete="off" tabindex="-1" hidden>
           </form>
         </div>
 
@@ -109,5 +111,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="contact.js" defer></script>
 </body>
 </html>
